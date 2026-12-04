@@ -57,6 +57,7 @@ import dowstodon from "../public/apps/dowstodon.png"
 import fread from "../public/apps/fread.png"
 import nicolium from "../public/apps/nicolium.png"
 import fursona from "../public/apps/fursona.png"
+import nysa from "../public/apps/nysa.png"
 import mastui from "../public/apps/mastui.png"
 import tootcli from "../public/apps/tootcli.png"
 import mastodonel from "../public/apps/mastodonel.png"
@@ -363,6 +364,14 @@ export const apps: AppsList = {
       icon: fursona,
       url: "https://apps.apple.com/us/app/fursona-furry-social-app/id6754586637",
       paid: false,
+      open: false,
+    },
+    {
+      released_on: "Dec 1, 2026",
+      name: "Nysa",
+      icon: nysa,
+      url: "https://apps.apple.com/app/id6774302245",
+      paid: true,
       open: false,
     },
   ],
