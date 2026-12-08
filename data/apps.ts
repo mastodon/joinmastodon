@@ -60,6 +60,7 @@ import fursona from "../public/apps/fursona.png"
 import mastui from "../public/apps/mastui.png"
 import tootcli from "../public/apps/tootcli.png"
 import mastodonel from "../public/apps/mastodonel.png"
+import postdaily from "../public/apps/postdaily.png"
 
 import { z } from "zod"
 
@@ -435,6 +436,13 @@ export const apps: AppsList = {
       url: "https://web.nicolium.app/",
       open: true,
       source_url: "https://codeberg.org/mkljczk/nicolium",
+    },
+    {
+      name: "PostDaily",
+      icon: postdaily,
+      url: "https://www.postdaily.app",
+      paid: false,
+      open: false,
     },
   ],
   desktop: [
