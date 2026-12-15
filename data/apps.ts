@@ -203,7 +203,8 @@ export const apps: AppsList = {
       icon: fread,
       url: "https://play.google.com/store/apps/details?id=com.zhangke.fread",
       paid: false,
-      open: false,
+      open: true,
+      source_url: "https://github.com/0xZhangKe/fread",
     },
   ],
   ios: [
