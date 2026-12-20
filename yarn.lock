@@ -5630,7 +5630,7 @@ __metadata:
     react-dom: "npm:^19.0.0"
     react-intl: "npm:^7.1.14"
     react-markdown: "npm:^10.1.0"
-    sass: "npm:^1.102.0"
+    sass: "npm:^2.0.0"
     sharp: "npm:^0.35.3"
     stripe: "npm:^18.5.0"
     tailwindcss: "npm:^3.4.19"
@@ -7393,9 +7393,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sass@npm:^1.102.0":
-  version: 1.103.1
-  resolution: "sass@npm:1.103.1"
+"sass@npm:^2.0.0":
+  version: 2.2.0
+  resolution: "sass@npm:2.2.0"
   dependencies:
     "@parcel/watcher": "npm:^2.4.1"
     chokidar: "npm:^5.0.0"
@@ -7406,7 +7406,7 @@ __metadata:
       optional: true
   bin:
     sass: sass.js
-  checksum: 10c0/8c786a201d9484e9968784d672372fabb342f3b4d1c4629ffdcfba92e4f2c00e659f4e32244c870850f7c2d254ce773da3fc1ec40b4282ccd113c0c086fa36bd
+  checksum: 10c0/9dadb5584bf253da46ef358ead1ca9bdf7504dc01bb84d310c1091796a126908a44bf6e13a4fb0dc35a9cd520b786d30371a5b58c0a61ca4b53ef76a3bdd8403
   languageName: node
   linkType: hard
 
