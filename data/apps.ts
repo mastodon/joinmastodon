@@ -60,6 +60,7 @@ import fursona from "../public/apps/fursona.png"
 import mastui from "../public/apps/mastui.png"
 import tootcli from "../public/apps/tootcli.png"
 import mastodonel from "../public/apps/mastodonel.png"
+import wallflower from "../public/apps/wallflower.png"
 
 import { z } from "zod"
 
@@ -207,6 +208,15 @@ export const apps: AppsList = {
     },
   ],
   ios: [
+    {
+      released_on: "Jun 17, 2026",
+      name: "Wallflower",
+      icon: wallflower,
+      url: "https://apps.apple.com/app/wallflower-social-reader/id6777813431",
+      paid: true,
+      open: false,
+      hidden_from_all: true,
+    },
     {
       name: "Toot!",
       icon: toot,
@@ -368,6 +378,14 @@ export const apps: AppsList = {
   ],
   web: [
     {
+      released_on: "Jun 17, 2026",
+      name: "Wallflower",
+      icon: wallflower,
+      url: "https://thewallflower.app",
+      paid: false,
+      open: false,
+    },
+    {
       name: "Pinafore",
       icon: pinafore,
       url: "https://pinafore.social",
@@ -438,6 +456,15 @@ export const apps: AppsList = {
     },
   ],
   desktop: [
+    {
+      released_on: "Jun 17, 2026",
+      name: "Wallflower",
+      icon: wallflower,
+      url: "https://apps.apple.com/app/wallflower-social-reader/id6777813431",
+      paid: true,
+      open: false,
+      hidden_from_all: true,
+    },
     {
       name: "Tokodon",
       icon: tokodon,
