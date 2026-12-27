@@ -60,6 +60,7 @@ import fursona from "../public/apps/fursona.png"
 import mastui from "../public/apps/mastui.png"
 import tootcli from "../public/apps/tootcli.png"
 import mastodonel from "../public/apps/mastodonel.png"
+import kipwiseAgent from "../public/apps/kipwise-agent.png"
 
 import { z } from "zod"
 
@@ -435,6 +436,14 @@ export const apps: AppsList = {
       url: "https://web.nicolium.app/",
       open: true,
       source_url: "https://codeberg.org/mkljczk/nicolium",
+    },
+    {
+      released_on: "Dec 28, 2026",
+      name: "Kipwise Agent",
+      icon: kipwiseAgent,
+      url: "https://kipwise.com/integrations/mastodon-agent",
+      paid: true,
+      open: false,
     },
   ],
   desktop: [
