@@ -36,7 +36,7 @@
     "react": "^19.0.0",
     "react-blurhash": "^0.3.0",
     "react-dom": "^19.0.0",
-    "react-intl": "^7.1.14",
+    "react-intl": "^13.0.0",
     "react-markdown": "^10.1.0",
     "sass": "^1.102.0",
     "sharp": "^0.35.3",
@@ -46,7 +46,7 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.6",
-    "@formatjs/cli": "^6.16.16",
+    "@formatjs/cli": "^7.0.0",
     "@svgr/webpack": "^8.1.0",
     "@tanstack/react-query-devtools": "^5.101.4",
     "@types/lodash": "^4.17.25",
